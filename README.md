@@ -1,8 +1,8 @@
 # 👋 Hi there, I'm Mostafa (mst-ghi) ![GitHub followers](https://img.shields.io/github/followers/mst-ghi)
 
-**Senior Full-Stack Developer | NestJS • Next.js • Golang • Turborepo**
+**Senior Software Engineer | NestJS • Next.js • Golang • Turborepo**
 
-⚡ Senior Full-Stack Developer with **9+ years of experience** designing and building scalable web platforms using **NestJS**, **Next.js**, **Golang**, and **Turborepo**.
+⚡ Senior Software Engineer with **9+ years of experience** designing and building scalable web platforms using **NestJS**, **Next.js**, **Golang**, and **Turborepo**.
 <br><br>⚡ I specialize in **monorepo architectures**, **multi-tenant systems**, **real-time features**, and clean, maintainable codebases — and I have experience in mobile development with **React Native**. I've delivered complex products from architecture to production for startups and established companies.
 <br><br>⚡ Based in **Isfahan, Iran**. Open to remote opportunities.
 

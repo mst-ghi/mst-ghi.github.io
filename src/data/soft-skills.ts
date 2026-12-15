@@ -6,4 +6,5 @@ export const SoftSkillItems: HighlightSkill[] = [
   { id: 'ownership' },
   { id: 'problemSolving' },
   { id: 'collaboration' },
+  { id: 'leadership' },
 ];

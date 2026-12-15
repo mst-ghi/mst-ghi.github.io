@@ -6,8 +6,7 @@ export const VibeCodingItems: HighlightSkill[] = [
   { id: 'claude' },
   { id: 'cursor' },
   { id: 'codex' },
-  { id: 'deepseek' },
-  { id: 'qwen' },
+  { id: 'opencode' },
   { id: 'speckit' },
   { id: 'knowledge' },
 ];

@@ -7,7 +7,7 @@ export const AppData = {
   address: 'Isfahan, Iran',
   nickname: 'mst-ghi',
   birthday: 'April 2, 1993',
-  headline: 'Senior Full-Stack Developer',
+  headline: 'Senior Software Engineer',
   resumes: [
     {
       lang: 'en' as const,
@@ -26,7 +26,7 @@ export const AppData = {
       ariaLabel: 'Download Persian CV',
     },
   ],
-  description: `Senior Full-Stack Developer with ${experienceYear} years of experience designing and building scalable web platforms with NestJS, Next.js, Golang, and Turborepo. Specialized in monorepo architectures, multi-tenant systems, real-time features, and clean, maintainable codebases — with mobile experience in React Native. Delivering complex products from architecture to production for startups and established companies.`,
+  description: `Senior Software Engineer with ${experienceYear} years of experience designing and building scalable web platforms with NestJS, Next.js, Golang, and Turborepo. Specialized in monorepo architectures, multi-tenant systems, real-time features, and clean, maintainable codebases — with mobile experience in React Native. Delivering complex products from architecture to production for startups and established companies.`,
   experienceYear,
   site: 'https://mst-ghi.github.io/',
   headlineStacks: [

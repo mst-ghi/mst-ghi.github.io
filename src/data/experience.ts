@@ -1,5 +1,6 @@
 export interface Experience {
   company: string;
+  title?: string;
   period: string;
   type: string;
   current?: boolean;
@@ -9,26 +10,31 @@ export interface Experience {
 export const AppExperience: Experience[] = [
   {
     company: 'AllinGo',
+    title: 'Senior Software Engineer',
     period: 'Aug 2025 — Aug 2026',
     type: 'Full-time',
     points: [
-      'Building Golang backend services (Gin) with Swagger/OpenAPI docs, Redis, and OpenTelemetry-based observability',
-      'Managing database schema and migrations with Atlas and type-safe SQL access via Bob',
-      'Owning the Turborepo monorepo of multiple web apps and shared UI component libraries',
-      'Built customer-facing apps and dashboards with React, Vite, and Next.js',
-      'Implemented consistent, scalable UI with MUI and Tailwind CSS, global state with Zustand, and secure cross-app auth via shared cookies',
-      'Applied Atomic Design and feature-based architecture for modular, maintainable UI',
+      'Designed and built production backend services with Golang (Gin) and Node.js, including Swagger/OpenAPI contracts, Redis caching, queues, and OpenTelemetry observability',
+      'Owned PostgreSQL and MongoDB data layers, including schema design and migrations with Atlas and type-safe SQL access via Bob',
+      'Led Turborepo monorepo management across multiple web apps and shared UI libraries, and maintained CI/CD workflows',
+      'Delivered customer-facing apps and dashboards with React, Next.js, and Vite, applying Atomic Design and feature-based architecture',
+      'Built partner integrations and secure cross-app authentication via shared cookies, with global state via Zustand',
+      'Promoted code quality and code security, used Claude and Codex for AI-assisted development, and maintained a shared knowledge base',
+      'Owned features end-to-end with clear technical communication and problem solving across product, design, and engineering',
     ],
   },
   {
     company: 'Freelance',
+    title: 'Senior Software Engineer',
     period: 'Oct 2024 — Jun 2025',
     type: 'Flexible-time',
     points: [
-      'Cross-platform, performant Web Apps & PWAs',
-      'Mini-Apps (TMA) with seamless third-party platform integration',
-      'Backend with Node.js, NestJS, Prisma, and TypeORM',
-      'Frontend with React.js, Next.js, Turborepo, and Mantine',
+      'Delivered cross-platform, performant web apps, PWAs, and React Native mobile apps for multiple clients',
+      'Architected full-stack solutions with Golang, Node.js, NestJS, PostgreSQL, MongoDB, Redis, Prisma, and TypeORM',
+      'Built frontends with React, Next.js, Turborepo, and Mantine, plus Telegram Mini Apps (TMA) with third-party partner integrations',
+      'Used caching and queues to improve performance and reliability, and maintained CI/CD workflows with a focus on code quality and code security',
+      'Owned projects end-to-end, from architecture and implementation through delivery, with direct technical communication to clients',
+      'Used AI-assisted development (Claude, Codex) and knowledge-base documentation',
     ],
   },
   {

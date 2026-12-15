@@ -6,5 +6,4 @@ export { default as SoftSkills } from './SoftSkills';
 export { default as Experience } from './Experience';
 export { default as Projects } from './Projects';
 export { default as OpenSource } from './OpenSource';
-export { default as Writing } from './Writing';
 export { default as Contact } from './Contact';

@@ -6,9 +6,9 @@ export const personJsonLd = {
   email: 'mostafagholamidev@gmail.com',
   telephone: '+989365895522',
   birthDate: '1993-04-02',
-  jobTitle: 'Senior Full-Stack Developer',
+  jobTitle: 'Senior Software Engineer',
   description:
-    'Senior Full-Stack Developer with 9+ years of experience designing and building scalable web platforms using NestJS, Next.js, Golang, and Turborepo. Specialized in monorepo architectures, multi-tenant systems, real-time features, and clean, maintainable codebases. Experienced in mobile development with React Native.',
+    'Senior Software Engineer with 9+ years of experience designing and building scalable web platforms using NestJS, Next.js, Golang, and Turborepo. Specialized in monorepo architectures, multi-tenant systems, real-time features, and clean, maintainable codebases. Experienced in mobile development with React Native.',
   url: 'https://mst-ghi.github.io/',
   image: 'https://mst-ghi.github.io/me-square.png',
   address: {
@@ -59,7 +59,7 @@ export const personJsonLd = {
   ],
   hasOccupation: {
     '@type': 'Occupation',
-    name: 'Software Developer',
+    name: 'Software Engineer',
     occupationalCategory: 'Software Development',
   },
 };
@@ -70,7 +70,7 @@ export const websiteJsonLd = {
   name: 'Mostafa Gholami Portfolio',
   url: 'https://mst-ghi.github.io/',
   description:
-    'Portfolio and projects of Mostafa Gholami, Senior Full-Stack Developer with 9+ years of experience.',
+    'Portfolio and projects of Mostafa Gholami, Senior Software Engineer with 9+ years of experience.',
   author: {
     '@type': 'Person',
     name: 'Mostafa Gholami',

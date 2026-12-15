@@ -7,7 +7,6 @@ import {
   Experience,
   Projects,
   OpenSource,
-  Writing,
   Contact,
 } from '@/components/sections';
 
@@ -22,7 +21,6 @@ export default function HomePage() {
       <Experience />
       <Projects />
       <OpenSource />
-      <Writing />
       <Contact />
     </>
   );

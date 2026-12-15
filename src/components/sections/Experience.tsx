@@ -22,6 +22,7 @@ const Experience = () => {
         <div className='timeline'>
           {AppExperience.map((exp, idx) => {
             const copy = t.experience.items[exp.company as keyof typeof t.experience.items];
+            const title = 'title' in copy ? copy.title : null;
             return (
               <Reveal key={exp.company + copy.period} className='tl-item' delay={idx * 60}>
                 <div className='tl-card'>
@@ -33,6 +34,7 @@ const Experience = () => {
                     </span>
                     <span className='tl-period'>{copy.period}</span>
                   </div>
+                  {title && <div className='tl-role'>{title}</div>}
                   <ul className='tl-points'>
                     {copy.points.map((point) => (
                       <li key={point}>{point}</li>

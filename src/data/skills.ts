@@ -79,15 +79,7 @@ export const AppSkills: SkillGroup[] = [
     title: 'Vibe Coding',
     icon: 'sparkles',
     accent: 'amber',
-    skills: [
-      'Claude',
-      'Cursor',
-      'Codex',
-      'DeepSeek',
-      'Qwen',
-      'GitHub Spec-Kit',
-      'Knowledge Management',
-    ],
+    skills: ['Claude', 'Cursor', 'Codex', 'OpenCode', 'GitHub Spec-Kit', 'Knowledge Management'],
   },
   {
     title: 'Soft Skills',
@@ -99,6 +91,7 @@ export const AppSkills: SkillGroup[] = [
       'Ownership',
       'Problem Solving',
       'Collaboration',
+      'Technical Leadership',
     ],
   },
 ];

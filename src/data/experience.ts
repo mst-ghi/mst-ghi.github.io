@@ -24,6 +24,20 @@ export const AppExperience: Experience[] = [
     ],
   },
   {
+    company: 'Couple Nest',
+    title: 'Senior Software Engineer',
+    period: 'May 2026 — Oct 2026',
+    type: 'Project-based',
+    points: [
+      'Built the Go (Gin, GORM) API and PostgreSQL schema from scratch with 60 reversible migrations, dual auth (mobile opaque tokens + backoffice JWT), role guards, and Swagger/OpenAPI docs',
+      'Implemented the activity engine (branching step resolver, Check-in / Guess / Collab / Chat play loops), scheduled Postbox notes, albums, memories journal, pairing with anti-abuse, and a push notification scheduler',
+      'Built the Next.js 16 + Mantine backoffice with Activity Studio, schema validation, versioned authoring with rollback, and role-gated admin tools',
+      'Developed the React Native / Expo mobile app with native Android & iOS projects, TanStack Query, Zustand, and Figma-driven UI',
+      'Owned Docker-based CI/CD (GitHub Actions → Docker Hub → SSH Compose deploy), PostgreSQL + MinIO/S3 object storage, config/secrets handling, and server operations',
+      'Wrote cross-repo product specs, architecture docs, and ~95 API flow references in a Mintlify docs site as the single source of truth',
+    ],
+  },
+  {
     company: 'Freelance',
     title: 'Senior Software Engineer',
     period: 'Oct 2024 — Jun 2025',

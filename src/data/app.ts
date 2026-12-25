@@ -38,8 +38,8 @@ export const AppData = {
   ],
   stats: [
     { value: '9+', label: 'Years of Experience' },
-    { value: '20+', label: 'Projects Delivered' },
-    { value: '10+', label: 'Companies & Teams' },
+    { value: '21+', label: 'Projects Delivered' },
+    { value: '11+', label: 'Companies & Teams' },
     { value: '2', label: 'Open Source Hubs' },
   ],
   education: {

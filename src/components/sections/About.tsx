@@ -8,8 +8,8 @@ const About = () => {
   const { t } = useI18n();
   const stats = [
     { value: '9+', label: t.stats.experience },
-    { value: '20+', label: t.stats.projects },
-    { value: '10+', label: t.stats.companies },
+    { value: '21+', label: t.stats.projects },
+    { value: '11+', label: t.stats.companies },
     { value: '2', label: t.stats.opensource },
   ];
 

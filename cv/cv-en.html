@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mostafa Gholami - Senior Software Engineer CV</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 14mm 18mm;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 8.5pt;
+        line-height: 1.34;
+        color: #1f2733;
+      }
+      header h1 {
+        margin: 0 0 3px;
+        font-size: 21pt;
+        letter-spacing: -0.4px;
+        color: #111827;
+      }
+      header .role { font-size: 11pt; color: #374151; margin-bottom: 6px; }
+      header .sub { color: #4b5563; margin-bottom: 4px; }
+      a { color: #1d4ed8; text-decoration: underline; }
+      .links { margin-bottom: 10px; }
+      .links a { margin-right: 10px; }
+      h2 {
+        font-size: 8.6pt;
+        text-transform: uppercase;
+        letter-spacing: 0.7px;
+        color: #1d4ed8;
+        border-bottom: 1px solid #cbd5e1;
+        padding-bottom: 2px;
+        margin: 9px 0 5px;
+        page-break-after: avoid;
+      }
+      p { margin: 0 0 4px; }
+      table.skills { width: 100%; border-collapse: collapse; }
+      table.skills td { padding: 1px 0; vertical-align: top; }
+      table.skills td:first-child { width: 24%; font-weight: bold; }
+      .job { page-break-inside: avoid; margin-bottom: 6px; }
+      .job-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        font-weight: bold;
+        font-size: 9.8pt;
+      }
+      .job-head .period { font-weight: normal; font-size: 8.8pt; color: #4b5563; }
+      .job-meta { font-size: 8.8pt; color: #4b5563; margin: 0 0 3px; }
+      ul { margin: 0; padding-left: 16px; }
+      li { margin-bottom: 1px; }
+      .project { page-break-inside: avoid; margin-bottom: 5px; }
+      .project h3 { margin: 0 0 1px; font-size: 9.6pt; }
+      .project .proj-links { font-size: 8.6pt; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Mostafa Gholami</h1>
+      <div class="role">Senior Software Engineer</div>
+      <div class="sub">Open to remote opportunities</div>
+      <div class="sub">
+        <a href="mailto:mostafagholamidev@gmail.com">mostafagholamidev@gmail.com</a>
+        · +98 936 589 5522 · Isfahan, Iran
+      </div>
+      <div class="sub links">
+        <a href="https://mst-ghi.github.io">mst-ghi.github.io</a>
+        <a href="https://linkedin.com/in/mst-ghi">linkedin.com/in/mst-ghi</a>
+        <a href="https://github.com/mst-ghi">github.com/mst-ghi</a>
+      </div>
+    </header>
+
+    <h2>Professional Summary</h2>
+    <p>
+      Senior Software Engineer with 9+ years of experience designing and building scalable web
+      platforms using NestJS, Next.js, Golang, and Turborepo. Specialized in monorepo architectures,
+      multi-tenant systems, real-time features, and clean maintainable codebases. Experienced in
+      mobile development with React Native and Expo, plus end-to-end product delivery from
+      architecture and CI/CD to production. Proven track record of delivering complex products for
+      startups and established companies.
+    </p>
+
+    <h2>Technical Skills</h2>
+    <table class="skills">
+      <tr><td>Core Stack</td><td>NestJS · Node.js · Golang · Next.js · React · TypeScript · Turborepo</td></tr>
+      <tr><td>Backend</td><td>Gin · GORM · Prisma · TypeORM · PostgreSQL · MongoDB · Redis · Socket.IO · Kafka · JWT / ACL · Microservices</td></tr>
+      <tr><td>Frontend &amp; Mobile</td><td>React Query · Zustand · React Native · Expo · Mantine UI · Material UI · Tailwind CSS</td></tr>
+      <tr><td>Engineering</td><td>System Design · Clean Architecture · Code Review · CI/CD · Docker · Docker Compose · Testing · Performance Optimization</td></tr>
+      <tr><td>AI-Assisted Dev</td><td>Claude · Cursor · Codex · DeepSeek · Qwen · GitHub Spec-Kit · Knowledge Management</td></tr>
+      <tr><td>Soft Skills</td><td>Technical Communication · Mentoring · Ownership · Problem Solving · Collaboration</td></tr>
+    </table>
+
+    <h2>Work Experience</h2>
+
+    <div class="job">
+      <div class="job-head"><span>Senior Software Engineer</span><span class="period">Aug 2025 – Aug 2026</span></div>
+      <div class="job-meta">AllinGo · Full-time | Remote / Iran</div>
+      <ul>
+        <li>Designed and built production backend services with Golang (Gin) and Node.js, including Swagger/OpenAPI contracts, Redis caching, queues, and OpenTelemetry observability.</li>
+        <li>Owned PostgreSQL and MongoDB data layers, including schema design and migrations with Atlas and type-safe SQL access via Bob.</li>
+        <li>Led Turborepo monorepo management across multiple web apps and shared UI libraries, and maintained CI/CD workflows.</li>
+        <li>Delivered customer-facing apps and dashboards with React, Next.js, and Vite, applying Atomic Design and feature-based architecture.</li>
+        <li>Built partner integrations and secure cross-app authentication via shared cookies, with global state via Zustand.</li>
+        <li>Promoted code quality and code security, used Claude and Codex for AI-assisted development, and maintained a shared knowledge base.</li>
+        <li>Owned features end-to-end with clear technical communication and problem solving across product, design, and engineering.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><span>Senior Software Engineer</span><span class="period">May 2026 – Oct 2026</span></div>
+      <div class="job-meta">Couple Nest · Project-based | Remote</div>
+      <ul>
+        <li>Built the Go (Gin, GORM) API and PostgreSQL schema from scratch with 60 reversible migrations, dual auth (mobile opaque tokens + backoffice JWT), role guards, and Swagger/OpenAPI docs.</li>
+        <li>Implemented the activity engine (branching step resolver, Check-in / Guess / Collab / Chat play loops), scheduled Postbox notes, albums, memories journal, pairing with anti-abuse, and a push notification scheduler.</li>
+        <li>Built the Next.js 16 + Mantine backoffice with Activity Studio, schema validation, versioned authoring with rollback, and role-gated admin tools.</li>
+        <li>Developed the React Native / Expo mobile app with native Android &amp; iOS projects, TanStack Query, Zustand, and Figma-driven UI.</li>
+        <li>Owned Docker-based CI/CD (GitHub Actions → Docker Hub → SSH Compose deploy), PostgreSQL + MinIO/S3 object storage, config/secrets handling, and server operations.</li>
+        <li>Wrote cross-repo product specs, architecture docs, and ~95 API flow references in a Mintlify docs site as the single source of truth.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><span>Senior Software Engineer</span><span class="period">Oct 2024 – Jun 2025</span></div>
+      <div class="job-meta">Freelance · Flexible-time | Remote</div>
+      <ul>
+        <li>Delivered cross-platform, performant web apps, PWAs, and React Native mobile apps for multiple clients.</li>
+        <li>Architected full-stack solutions with Golang, Node.js, NestJS, PostgreSQL, MongoDB, Redis, Prisma, and TypeORM.</li>
+        <li>Built frontends with React, Next.js, Turborepo, and Mantine, plus Telegram Mini Apps (TMA) with third-party partner integrations.</li>
+        <li>Used caching and queues to improve performance and reliability, and maintained CI/CD workflows with a focus on code quality and code security.</li>
+        <li>Owned projects end-to-end, from architecture and implementation through delivery, with direct technical communication to clients.</li>
+        <li>Used AI-assisted development (Claude, Codex) and knowledge-base documentation.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><span>Full-Stack Developer</span><span class="period">Oct 2021 – Oct 2024</span></div>
+      <div class="job-meta">Avid Advice · Full-time | Iran</div>
+      <ul>
+        <li>Architected and developed a large multi-tenant platform consisting of 5 web applications and 12 shared libraries using Turborepo and Next.js.</li>
+        <li>Built real-time online class sessions and communication features enabling live interaction between users.</li>
+        <li>Designed and implemented a flexible page builder and comprehensive admin panel for managing content, users, and sellers.</li>
+        <li>Utilized Mantine UI + Tailwind CSS to create a consistent and scalable design system across all applications.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><span>Backend Developer</span><span class="period">Sep 2023 – Mar 2024</span></div>
+      <div class="job-meta">Karizor · Part-time | Iran</div>
+      <ul>
+        <li>Designed and developed 8 microservices using NestJS and Lumen with Kafka as the message broker.</li>
+        <li>Implemented real-time notifications and a device activity logger for tracking system events.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><span>Backend Developer</span><span class="period">Jan 2023 – Sep 2023</span></div>
+      <div class="job-meta">Alert · Part-time | Iran</div>
+      <ul>
+        <li>Built 5 microservices using NestJS and Lumen with Kafka and Redis for an intelligent fire safety and emergency system (IoT).</li>
+        <li>Implemented real-time notifications and operator activity logging for monitoring and auditing.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><span>Full-Stack Developer</span><span class="period">Dec 2020 – Feb 2022</span></div>
+      <div class="job-meta">Telebourse · Full-time | Iran</div>
+      <ul>
+        <li>Developed stock market data aggregation using web scraping techniques and designed multiple financial charting components.</li>
+        <li>Built backend services with NestJS and Lumen, and frontend applications with Nuxt.js.</li>
+      </ul>
+    </div>
+
+    <h2>Selected Projects</h2>
+
+    <div class="project">
+      <h3>Couple Nest — Relationship App</h3>
+      <p>
+        Couples' relationship app with research-backed activities, Check-in / Guess / Collab / Chat play
+        loops, Postbox scheduled notes, albums, and memories. Built the Go (Gin/GORM/PostgreSQL) API,
+        Next.js backoffice &amp; Activity Studio, React Native / Expo app, and Docker-based CI/CD and
+        server infrastructure (landing page by the product owner).
+      </p>
+      <div class="proj-links"><a href="https://www.couplenest.net/">couplenest.net</a> · <a href="https://backoffice.couplenest.net/signin">backoffice</a> · <a href="https://www.couplenest.net/join/">get the app</a></div>
+    </div>
+
+    <div class="project">
+      <h3>Allingo – Multi-Service Aggregator Platform</h3>
+      <p>
+        Multi-app platform (Next.js landing + React/Vite client &amp; admin dashboards) that aggregates
+        ride, delivery, and food services. Users can compare the fastest, cheapest, and most available
+        options in one place. Built with Turborepo, MUI, and Tailwind CSS.
+      </p>
+      <div class="proj-links"><a href="https://allingo.vn/">allingo.vn</a> · <a href="https://admin.allingo.vn/">admin.allingo.vn</a> · <a href="https://business.allingo.vn/">business.allingo.vn</a></div>
+    </div>
+
+    <div class="project">
+      <h3>AvidBizz – Social &amp; Business Platform</h3>
+      <p>
+        Large-scale social media and business platform featuring store, chat, online sessions/classes,
+        multi-business support, and a website builder. Frontend built with Turborepo + Next.js; backend
+        uses microservices architecture.
+      </p>
+      <div class="proj-links"><a href="https://avidbizz.com/">avidbizz.com</a> · <a href="https://seller.avidbizz.com">seller.avidbizz.com</a></div>
+    </div>
+
+    <div class="project">
+      <h3>Karizor – Digital Brand Boards</h3>
+      <p>
+        Digital advertising boards system with 8 microservices (NestJS + Lumen). Android app
+        communicates with backend to display scheduled content on various billboard sizes. Includes
+        advanced admin tools for designing and scheduling ad programs.
+      </p>
+      <div class="proj-links"><a href="https://karizor.com/">karizor.com</a></div>
+    </div>
+
+    <h2>Education</h2>
+    <p>Bachelor of Computer Engineering · Islamic Azad University</p>
+
+    <h2>Languages</h2>
+    <p>Persian (Native) · English (B1 – Intermediate)</p>
+
+    <h2>Open Source &amp; Links</h2>
+    <p>
+      GitHub Repositories: <a href="https://github.com/mst-ghi/nodejs-projects">Node.js Projects &amp; Libs</a> ·
+      <a href="https://github.com/mst-ghi/react-projects">React Projects &amp; Libs</a> ·
+      <a href="https://github.com/mst-ghi/co-learn">co-learn</a> ·
+      <a href="https://github.com/Dipi-App/app">Dipi App</a>
+    </p>
+    <p>
+      Portfolio: <a href="https://mst-ghi.github.io">mst-ghi.github.io</a> ·
+      LinkedIn: <a href="https://linkedin.com/in/mst-ghi">linkedin.com/in/mst-ghi</a> ·
+      Telegram: <a href="https://t.me/mostafa_ghi">t.me/mostafa_ghi</a>
+    </p>
+  </body>
+</html>

@@ -14,6 +14,19 @@ export interface Project {
 
 export const AppProjects: Project[] = [
   {
+    name: 'Couple Nest — Relationship App',
+    category: 'Mobile · API · Platform',
+    featured: true,
+    description:
+      'A couples’ relationship app built around research-backed daily activities, Check-in / Guess / Collab / Chat play loops, scheduled Postbox notes, albums, and memories. I owned the Go (Gin/GORM/PostgreSQL) API, the Next.js backoffice & Activity Studio, the React Native / Expo mobile app, plus Docker-based CI/CD and server operations (May – Oct 2026). The landing page was handled by the product owner.',
+    stack: ['Golang', 'Gin', 'GORM', 'PostgreSQL', 'Next.js', 'React Native', 'Expo', 'Docker'],
+    links: [
+      { label: 'couplenest.net', url: 'https://www.couplenest.net/' },
+      { label: 'backoffice', url: 'https://backoffice.couplenest.net/signin' },
+      { label: 'get the app', url: 'https://www.couplenest.net/join/' },
+    ],
+  },
+  {
     name: 'AllinGo — Aggregator Platform',
     category: 'Multi Web-App Platform',
     featured: true,
